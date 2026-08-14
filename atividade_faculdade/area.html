@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cálculo do círculo</title>
+</head>
+<body>
+    <script>
+        //solcitar ao usuáirio o valor do circulo
+        let raio = prompt('Dgitite o valor do raio do círculo:');
+
+        //converter o raio de string para número
+        raio = parseFloat(raio);
+
+        //calcular a área do círculo
+        const area = Math.PI * Math.pow(raio, 2);
+        
+        //exibir o resultado em um alerta
+        alert('A área do círculo é: ' + area); 
+
+        //exibir o resultado no console
+        console.log('A área do círculo é: ' + area);
+    </script>
+    
+</body>
+</html>

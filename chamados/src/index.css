@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+@import "tailwindcss";
+
+/* Tokens semânticos.
+   Os nomes carregam o significado no domínio (atrasado, critico, pausado),
+   não a aparência — trocar a cor do atraso é mexer em um lugar só. */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-superficie: #ffffff;
+  --color-fundo: #fafafa;
+  --color-borda: #e5e5e5;
+  --color-borda-forte: #d4d4d4;
+
+  --color-tinta: #171717; /* texto principal      — 16.1:1 */
+  --color-tinta-media: #404040; /* texto secundário     — 10.4:1 */
+  --color-tinta-fraca: #64748b; /* texto de apoio       —  4.8:1 */
+
+  --color-atrasado: #dc2626; /* único destaque cromático */
+  --color-critico: #a16207; /* faltam menos de 20% do prazo */
+}
+
+/* Respeita quem desativou animações no sistema. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
