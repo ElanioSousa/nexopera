@@ -1,0 +1,68 @@
+@import url("https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&family=Sora:wght@300..800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-nex-yellow: #F5C518;
+  --color-nex-yellow-dark: #D4A917;
+  --color-nex-dark: #0a0a0f;
+  --color-nex-dark-light: #252B3B;
+  --color-nex-gray: var(--nex-bg);
+  --color-nex-gray-light: var(--nex-surface-solid);
+  --color-nex-card: var(--nex-surface);
+  --color-nex-card-border: var(--nex-border);
+  --color-nex-success: #10b981;
+  --color-nex-warning: #f59e0b;
+  --color-nex-error: #ef4444;
+  --color-nex-info: #3b82f6;
+  --color-nex-text: var(--nex-text);
+  --color-nex-muted: var(--nex-text-muted);
+  --font-sans: "Sora", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Gabarito", "Sora", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root,
+[data-theme="dark"] {
+  --nex-bg: #0d1117;
+  --nex-surface: rgba(18, 18, 26, 0.85);
+  --nex-surface-solid: #161b22;
+  --nex-border: rgba(255, 255, 255, 0.06);
+  --nex-text: #ffffff;
+  --nex-text-muted: #cbd5e1;
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --nex-bg: #f4f5fa;
+  --nex-surface: rgba(255, 255, 255, 0.92);
+  --nex-surface-solid: #ffffff;
+  --nex-border: rgba(10, 10, 15, 0.09);
+  --nex-text: #0a0a0f;
+  --nex-text-muted: #4b5563;
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 90px;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--nex-bg);
+  color: var(--nex-text);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+::selection {
+  background-color: rgba(139, 92, 246, 0.35);
+}
